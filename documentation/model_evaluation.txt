@@ -1,0 +1,137 @@
+========================================
+       AGRISCAN AI
+       MODEL EVALUATION REPORT
+========================================
+
+1. PROJECT OVERVIEW
+
+AgriScan AI is an AI-based crop disease
+classification project.
+
+The current system supports:
+- Cotton
+- Groundnut
+- Wheat
+
+Model Architecture:
+MobileNetV3 Small
+
+Framework:
+PyTorch
+
+Hardware:
+CPU
+
+
+2. COTTON MODEL
+
+Test Images: 277
+Accuracy: 87%
+
+Macro Precision: 0.86
+Macro Recall: 0.84
+Macro F1-Score: 0.85
+
+
+3. GROUNDNUT MODEL
+
+Test Images: 2451
+Accuracy: 90%
+
+Macro Precision: 0.91
+Macro Recall: 0.90
+Macro F1-Score: 0.90
+
+
+4. WHEAT MODEL
+
+Test Images: 370
+Accuracy: 72%
+
+Macro Precision: 0.78
+Macro Recall: 0.65
+Macro F1-Score: 0.67
+
+
+5. OBSERVATIONS
+
+- Groundnut achieved the highest accuracy.
+- Cotton achieved good overall performance.
+- Wheat requires further improvement.
+- Brown rust detection needs attention.
+- Healthy groundnut classification needs improvement.
+
+
+6. FUTURE IMPROVEMENTS
+
+- Improve training and validation.
+- Increase dataset quality.
+- Improve wheat classification.
+- Test with real-world field images.
+- Add confidence-based warnings.
+- Integrate models with Django backend.
+
+
+========================================
+       END OF REPORT
+========================================
+========================================
+10-EPOCH MODEL EVALUATION RESULTS
+========================================
+
+Cotton:
+Accuracy: 92%
+Macro Precision: 0.91
+Macro Recall: 0.90
+Macro F1-score: 0.90
+
+Groundnut:
+Accuracy: 89%
+Macro Precision: 0.90
+Macro Recall: 0.89
+Macro F1-score: 0.89
+
+Wheat:
+Accuracy: 85%
+Macro Precision: 0.86
+Macro Recall: 0.83
+Macro F1-score: 0.84
+
+Observations:
+1. Cotton achieved 92% accuracy.
+2. Groundnut achieved 89% accuracy.
+3. Wheat improved significantly from 72% to 85%.
+4. Groundnut early leaf spot is frequently confused
+   with healthy leaves.
+5. Further improvements are needed for groundnut
+   disease classification.
+
+   10-EPOCH MODEL EVALUATION RESULTS
+
+Cotton:
+Accuracy: 92%
+Macro Precision: 0.91
+Macro Recall: 0.90
+Macro F1-score: 0.90
+Test Images: 277
+
+Groundnut:
+Accuracy: 89%
+Macro Precision: 0.90
+Macro Recall: 0.89
+Macro F1-score: 0.89
+Test Images: 2451
+
+Wheat:
+Accuracy: 85%
+Macro Precision: 0.86
+Macro Recall: 0.83
+Macro F1-score: 0.84
+Test Images: 370
+
+OBSERVATIONS:
+1. Cotton improved from 87% to 92%.
+2. Groundnut changed from 90% to 89%.
+3. Wheat improved from 72% to 85%.
+4. Groundnut early_leaf_spot and healthy_leaf still need improvement.
+5. More testing and model improvements are required before real-world use.
