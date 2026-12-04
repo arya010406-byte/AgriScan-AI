@@ -83,7 +83,7 @@ function App() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/api/diagnosis/predict/',
+        'https://agriscan-ai-djz8.onrender.com/api/diagnosis/predict/',
         {
           method: 'POST',
           headers: {

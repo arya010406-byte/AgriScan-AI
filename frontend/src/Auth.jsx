@@ -23,7 +23,7 @@ function Auth({ onBack, onLoginSuccess }) {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/api/accounts/${endpoint}`,
+       'https://agriscan-ai-djz8.onrender.com/api/accounts/${endpoint}'
         {
           method: 'POST',
           headers: {
