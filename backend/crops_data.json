@@ -1,0 +1,92 @@
+[
+{
+  "model": "crops.crop",
+  "pk": 1,
+  "fields": {
+    "name": "Cotton",
+    "scientific_name": "Gossypium",
+    "description": "A major commercial fibre crop",
+    "image": "crop_images/7b36afeb-d873-4897-acd1-d5f0e4f1aa1c.png"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 2,
+  "fields": {
+    "name": "Groundnut",
+    "scientific_name": "Arachis hypogaea",
+    "description": "An important oilseed and food crop",
+    "image": "crop_images/download.png"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 3,
+  "fields": {
+    "name": "Wheat",
+    "scientific_name": "Triticum aestivum",
+    "description": "A major cereal crop grown for its grain",
+    "image": "crop_images/wheat.png"
+  }
+},
+{
+  "model": "crops.disease",
+  "pk": 1,
+  "fields": {
+    "crop": 1,
+    "name": "Bacterial Blight",
+    "symptoms": "Angular leaf spots, water-soaked lesions, and dark veins.",
+    "description": "A bacterial disease affecting cotton leaves and sometimes stems."
+  }
+},
+{
+  "model": "crops.disease",
+  "pk": 2,
+  "fields": {
+    "crop": 1,
+    "name": "Alternaria Leaf Spot",
+    "symptoms": "Brown circular spots on leaves, often with concentric rings.",
+    "description": "A fungal disease that causes leaf spots and may lead to premature leaf drop."
+  }
+},
+{
+  "model": "crops.disease",
+  "pk": 3,
+  "fields": {
+    "crop": 2,
+    "name": "Early Leaf Spot",
+    "symptoms": "Brown circular spots on leaves, sometimes surrounded by a yellow halo.",
+    "description": "A fungal disease that can cause early leaf loss and reduce crop growth."
+  }
+},
+{
+  "model": "crops.disease",
+  "pk": 4,
+  "fields": {
+    "crop": 2,
+    "name": "Late Leaf Spot",
+    "symptoms": "Dark brown to black spots on the lower surface of leaves.",
+    "description": "A fungal disease that can cause severe defoliation."
+  }
+},
+{
+  "model": "crops.disease",
+  "pk": 5,
+  "fields": {
+    "crop": 3,
+    "name": "Leaf Rust",
+    "symptoms": "Small orange-brown powdery spots on wheat leaves.",
+    "description": "A fungal disease that reduces the plant's ability to produce healthy grain."
+  }
+},
+{
+  "model": "crops.disease",
+  "pk": 6,
+  "fields": {
+    "crop": 3,
+    "name": "Powdery Mildew",
+    "symptoms": "White powder-like patches on leaves and stems.",
+    "description": "A fungal disease that can affect wheat growth and grain development."
+  }
+}
+]
